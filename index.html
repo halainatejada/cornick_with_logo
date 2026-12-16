@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cozy little collection of cornick recipes, flavor ideas, and easy snack inspiration.">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>Cornick Kitchen — Little Recipes, Big Crunch</title>
+  <link rel="icon" type="image/png" href="images/cornick-kitchen-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f4ec;--paper:#fffefa;--ink:#292d25;--muted:#77796e;--green:#52634d;--green-dark:#354432;--sage:#e6eadf;--orange:#c8794f;--line:#e9e5da;--shadow:0 18px 45px rgba(48,55,40,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .announcement{padding:10px 15px;text-align:center;background:var(--green-dark);color:#f8f5ed;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:10;background:rgba(247,244,236,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(41,45,37,.08)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:'Playfair Display',serif;font-size:23px;font-weight:700;letter-spacing:-.04em}.brand img{width:62px;height:62px;object-fit:contain}.brand span{color:var(--orange)}.navlinks{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600;color:#555b50}.navlinks a:hover{color:var(--orange)}.nav-note{padding:10px 16px;border:1px solid #d8ddcf;border-radius:99px;color:var(--green-dark)}
+    .hero{padding:76px 0 82px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:'';width:22px;height:1px;background:var(--orange)}h1,h2,h3,p{margin-top:0}h1{font-family:'Playfair Display',serif;font-size:clamp(50px,6vw,78px);line-height:1.02;letter-spacing:-.055em;margin:20px 0}.hero h1 em{color:var(--orange);font-weight:500}.hero-copy{max-width:470px;color:var(--muted);font-size:15px;line-height:1.9}.hero-actions{display:flex;align-items:center;gap:22px;margin-top:28px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:white;border-radius:99px;padding:14px 21px;font-size:12px;font-weight:700;transition:.2s}.button:hover{background:var(--green-dark);transform:translateY(-2px)}.underlink{font-size:12px;font-weight:700;border-bottom:1px solid #9b9c91;padding:7px 0}.hero-image{position:relative}.hero-image img{height:480px;border-radius:48% 48% 18px 18px;box-shadow:var(--shadow)}.image-note{position:absolute;bottom:22px;left:-26px;background:var(--paper);padding:15px 19px;border-radius:13px;box-shadow:var(--shadow);font-family:'Playfair Display',serif;font-size:17px;transform:rotate(-4deg)}.image-note small{display:block;font:10px 'DM Sans',sans-serif;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:3px}
+    .intro-strip{background:var(--sage);padding:19px 0;text-align:center;color:var(--green-dark);font-size:12px;letter-spacing:.08em}.intro-strip span{padding:0 14px;color:var(--orange)}section.content{padding:82px 0}.section-heading{text-align:center;max-width:620px;margin:0 auto 38px}.section-heading h2{font:600 clamp(36px,4.5vw,52px)/1.08 'Playfair Display',serif;letter-spacing:-.04em;margin:13px 0}.section-heading p{font-size:13px;color:var(--muted);line-height:1.8}
+    .filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 0 30px}.filter{border:1px solid #dcded3;background:transparent;color:#60665a;padding:9px 16px;border-radius:99px;font:600 11px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}.filter:hover,.filter.active{background:var(--green);border-color:var(--green);color:white}
+    .recipe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.recipe-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(48,55,40,.035);transition:.25s}.recipe-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.recipe-card[hidden]{display:none}.recipe-photo{height:230px;position:relative;overflow:hidden}.recipe-photo img{height:100%;transition:transform .5s}.recipe-card:hover .recipe-photo img{transform:scale(1.04)}.tag{position:absolute;top:15px;left:15px;background:rgba(255,254,250,.94);padding:7px 11px;border-radius:99px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark)}.recipe-info{padding:22px}.recipe-info h3{font:600 24px 'Playfair Display',serif;margin:8px 0}.recipe-info p{font-size:12px;line-height:1.75;color:var(--muted);min-height:43px;margin-bottom:16px}.recipe-meta{display:flex;gap:15px;color:#77796e;font-size:10px;margin-bottom:17px}.recipe-meta span{display:flex;align-items:center;gap:5px}.recipe-details{border-top:1px solid var(--line);padding-top:14px}.recipe-details summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;color:var(--green);font-size:11px;font-weight:700}.recipe-details summary::-webkit-details-marker{display:none}.recipe-details summary:after{content:'+';font-size:19px;font-weight:400}.recipe-details[open] summary:after{content:'−'}.detail-content{padding-top:16px;font-size:12px;line-height:1.8;color:var(--muted)}.detail-content h4{font-size:11px;color:var(--ink);margin:12px 0 5px}.detail-content ul,.detail-content ol{padding-left:18px;margin:0}
+    .about{background:#e9ede4}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}.about-mark{width:min(100%,310px);aspect-ratio:1;margin:auto;display:grid;place-items:center}.about-mark img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 22px rgba(48,55,40,.10))}.about-copy h2{font:600 clamp(34px,4vw,48px)/1.1 'Playfair Display',serif;letter-spacing:-.04em;margin:14px 0}.about-copy p{color:#687064;font-size:13px;line-height:1.9;max-width:600px}.about-copy .small-note{font-size:11px;color:var(--green);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:20px}
+    .tip-box{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;background:#f0e4d7;border-radius:20px;padding:34px 40px}.tip-box h3{font:600 27px 'Playfair Display',serif;margin:0 0 7px}.tip-box p{color:#756b60;font-size:12px;line-height:1.7;margin:0;max-width:650px}.tip-icon{font-size:42px}
+    footer{background:var(--green-dark);color:#f4f1e8;padding:30px 0}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:11px;color:#d2d8cb}.footer-brand{font:700 22px 'Playfair Display',serif;color:#fff}.footer-brand span{color:#e3a17c}
+    @media(max-width:820px){.hero-grid{gap:35px}.hero-image img{height:390px}.recipe-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.navlinks{gap:18px}}
+    @media(max-width:580px){.wrap{width:calc(100% - 32px)}.nav{height:65px}.brand{font-size:22px}.navlinks{gap:12px;font-size:11px}.nav-note{display:none}.hero{padding:48px 0 60px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{gap:36px}h1{font-size:54px}.hero-image{max-width:440px;margin:auto;width:90%}.hero-image img{height:340px}.image-note{left:-16px;font-size:15px}.intro-strip{font-size:10px;line-height:2}.intro-strip span{padding:0 5px}.content{padding:65px 0!important}.recipe-grid{grid-template-columns:1fr;max-width:420px;margin:auto}.recipe-photo{height:245px}.recipe-info p{min-height:0}.about-grid{gap:30px}.about-mark{width:210px}.tip-box{grid-template-columns:1fr;padding:27px}.tip-icon{display:none}.footer-row{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="announcement">A cozy corner for crunchy cravings ✳</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Cornick Kitchen home"><img src="images/cornick-kitchen-logo.png" alt="Cornick Kitchen logo"><span>cornick kitchen.</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#recipes">Recipes</a>
+        <a href="#about">Our Kitchen</a>
+        <a href="#tips">Kitchen Note</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Welcome to our little kitchen</div>
+          <h1>Simple bites,<br><em>happy</em> moments.</h1>
+          <p class="hero-copy">A little collection of cornick recipes and snack ideas to try at home. Find a new favorite, explore easy flavor combinations, and make snack time extra special.</p>
+          <div class="hero-actions"><a class="button" href="#recipes">Explore recipes <span>↗</span></a><a class="underlink" href="#about">A little about us ↓</a></div>
+        </div>
+        <div class="hero-image">
+          <img src="images/cornick-tray.jpg" alt="Golden cornick ready to enjoy">
+          <div class="image-note">Made for sharing<small>little bites, big crunch</small></div>
+        </div>
+      </div>
+    </section>
+    <div class="intro-strip">GOOD FOOD, GOOD MOOD <span>✳</span> EASY IDEAS <span>✳</span> EXTRA CRUNCH</div>
+
+    <section class="content" id="recipes">
+      <div class="wrap">
+        <div class="section-heading"><div class="eyebrow">From our recipe collection</div><h2>What sounds good today?</h2><p>Browse the ideas below and open any recipe for its ingredients and simple steps.</p></div>
+        <div class="filters" role="group" aria-label="Filter recipes">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">All recipes</button>
+          <button class="filter" type="button" data-filter="classic" aria-pressed="false">Classic</button>
+          <button class="filter" type="button" data-filter="savory" aria-pressed="false">Savory</button>
+          <button class="filter" type="button" data-filter="snack" aria-pressed="false">Snack ideas</button>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="classic">
+            <div class="recipe-photo"><img src="images/cornick-tray.jpg" alt="A tray of golden cornick"><span class="tag">Classic</span></div>
+            <div class="recipe-info"><div class="eyebrow">A homemade favorite</div><h3>Classic Homemade Cornick</h3><p>Crunchy golden cornick made with simple pantry ingredients.</p><div class="recipe-meta"><span>◷ About 1 hour</span><span>✳ Easy to follow</span></div>
+              <details class="recipe-details"><summary>View ingredients & steps</summary><div class="detail-content"><h4>Ingredients</h4><ul><li>2 cups dried corn kernels (white or yellow)</li><li>Water, for soaking and boiling</li><li>Cooking oil, for deep-frying</li><li>Salt, to taste</li></ul><h4>Steps</h4><ol><li>Soak the dried corn overnight, then drain.</li><li>Boil until the kernels are tender. Drain and let them dry thoroughly.</li><li>Deep-fry in batches in hot oil until puffed and crisp. Keep a safe distance as kernels may pop.</li><li>Drain on paper towels and season with salt while warm. Cool before serving.</li></ol></div></details>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="savory">
+            <div class="recipe-photo"><img src="images/cornick-garlic.jpg" alt="Cornick with garlic and red chili"><span class="tag">Savory</span></div>
+            <div class="recipe-info"><div class="eyebrow">A little extra flavor</div><h3>Garlic & Chili Cornick</h3><p>A savory twist with fragrant garlic and a gentle kick of chili.</p><div class="recipe-meta"><span>◷ 10 minutes</span><span>✳ Easy</span></div>
+              <details class="recipe-details"><summary>View ingredients & steps</summary><div class="detail-content"><h4>Ingredients</h4><ul><li>2 cups plain cooked cornick</li><li>2 cloves garlic, finely minced</li><li>½ teaspoon chili flakes (adjust to taste)</li><li>1 teaspoon cooking oil</li><li>Salt, to taste</li></ul><h4>Steps</h4><ol><li>Warm the oil in a pan over low heat.</li><li>Add garlic and cook gently until fragrant. Avoid burning it.</li><li>Stir in the chili flakes, then add the cornick.</li><li>Toss until lightly coated. Season with salt, cool slightly, and serve.</li></ol></div></details>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="snack">
+            <div class="recipe-photo"><img src="images/cornick-bowl.jpg" alt="A bowl filled with crunchy cornick"><span class="tag">Snack idea</span></div>
+            <div class="recipe-info"><div class="eyebrow">For sharing</div><h3>Crunchy Cornick Mix</h3><p>An easy bowl of crunchy bites mixed with your favorite snack additions.</p><div class="recipe-meta"><span>◷ 5 minutes</span><span>✳ No cooking</span></div>
+              <details class="recipe-details"><summary>View ingredients & steps</summary><div class="detail-content"><h4>Ingredients</h4><ul><li>2 cups ready-to-eat cornick</li><li>½ cup roasted peanuts</li><li>½ cup crispy banana chips or another crunchy snack</li><li>A pinch of chili powder (optional)</li></ul><h4>Steps</h4><ol><li>Make sure all ingredients are cool and crisp.</li><li>Place the cornick, peanuts, and banana chips in a large bowl.</li><li>Add chili powder if you like a little heat.</li><li>Mix gently and serve right away to enjoy the crunch.</li></ol></div></details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-mark"><img src="images/cornick-kitchen-logo.png" alt="Cornick Kitchen illustrated corn mascot logo"></div>
+        <div class="about-copy"><div class="eyebrow">A little about this website</div><h2>Made for food lovers and curious cooks.</h2><p>Welcome to Cornick Kitchen! This website is a small recipe collection made to share simple ways to enjoy cornick. Whether you like it classic, garlicky, spicy, or mixed with other snacks, we hope you find an idea worth trying.</p><p>Take your time, choose a recipe, and make it your own. Happy snacking!</p><div class="small-note">Explore • Prepare • Enjoy</div></div>
+      </div>
+    </section>
+
+    <section class="content" id="tips">
+      <div class="wrap"><div class="tip-box"><div><div class="eyebrow">A little kitchen note</div><h3>Keep that crunch!</h3><p>Let freshly prepared cornick cool completely before storing it in a clean, airtight container. Any added seasoning or mix-ins should also be dry so the snack stays crisp longer.</p></div><div class="tip-icon" aria-hidden="true">🌽</div></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><div class="footer-brand">cornick kitchen<span>.</span></div><div>A little crunch, a lot of joy.</div><div>© <span id="year"></span> Cornick Kitchen</div></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const filterButtons = document.querySelectorAll('.filter');
+    const recipeCards = document.querySelectorAll('.recipe-card');
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const selected = button.dataset.filter;
+        filterButtons.forEach(item => {
+          const active = item === button;
+          item.classList.toggle('active', active);
+          item.setAttribute('aria-pressed', String(active));
+        });
+        recipeCards.forEach(card => {
+          card.hidden = selected !== 'all' && card.dataset.category !== selected;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
